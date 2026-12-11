@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#130d0e">
+  <meta name="description" content="دعوت‌نامه چهارشنبه‌سوری رامند؛ شبی برای کنار هم بودن، شادی و روشنایی.">
+  <title>چهارشنبه‌سوری رامند</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #130d0e;
+      --panel: #211416;
+      --panel-2: #2b1919;
+      --text: #fff4ed;
+      --muted: #c6aaa1;
+      --orange: #ff7a36;
+      --gold: #ffc16b;
+      --red: #d94332;
+      --line: rgba(255, 190, 130, .16);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background:
+        radial-gradient(ellipse at 50% -10%, rgba(196, 57, 34, .25), transparent 42rem),
+        radial-gradient(ellipse at 8% 55%, rgba(255, 111, 40, .08), transparent 30rem),
+        var(--bg);
+      color: var(--text);
+      font-family: "Vazirmatn", Tahoma, sans-serif;
+      line-height: 1.9;
+    }
+    a { color: inherit; }
+    .wrap { width: min(1080px, calc(100% - 40px)); margin-inline: auto; }
+    .topbar {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 22px 0; gap: 20px;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+    .brand img { width: 48px; height: 48px; object-fit: contain; }
+    .brand span { font-weight: 800; letter-spacing: .02em; }
+    .top-tag {
+      border: 1px solid var(--line); border-radius: 999px;
+      padding: 5px 13px; color: var(--gold); font-size: .82rem;
+      background: rgba(255,255,255,.025);
+    }
+    .hero {
+      min-height: 590px; display: grid; place-items: center; text-align: center;
+      padding: 72px 0 86px; position: relative; isolation: isolate;
+    }
+    .hero::before, .hero::after {
+      content: ""; position: absolute; z-index: -1; pointer-events: none;
+      border-radius: 50%; filter: blur(2px);
+    }
+    .hero::before {
+      width: 340px; height: 340px; bottom: 8px; left: 50%;
+      transform: translateX(-50%);
+      background: radial-gradient(circle, rgba(255,112,42,.22), rgba(214,49,31,.08) 48%, transparent 70%);
+    }
+    .hero::after {
+      width: 9px; height: 9px; top: 18%; right: 17%;
+      background: var(--gold); box-shadow: -100px 100px 0 2px rgba(255,122,54,.5), 170px 170px 0 1px rgba(255,193,107,.45), -210px 260px 0 1px rgba(255,122,54,.5);
+      opacity: .8;
+    }
+    .eyebrow { color: var(--gold); font-size: .92rem; font-weight: 600; }
+    .hero h1 {
+      font-size: clamp(2.7rem, 8vw, 5.7rem); line-height: 1.25;
+      margin: 14px 0 10px; font-weight: 900;
+      background: linear-gradient(180deg, #fff1d9 8%, #ffad62 54%, #f05a32 100%);
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+      text-shadow: 0 12px 50px rgba(255,92,42,.12);
+    }
+    .hero p { max-width: 610px; margin: 0 auto; color: var(--muted); font-size: clamp(1rem, 2.4vw, 1.16rem); }
+    .actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 30px; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 11px 22px; border-radius: 12px; text-decoration: none;
+      font-weight: 700; transition: transform .2s, background .2s;
+    }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-primary { background: linear-gradient(135deg, #ff9a4e, #e84c31); color: #210f0d; box-shadow: 0 10px 28px rgba(232,76,49,.2); }
+    .btn-quiet { border: 1px solid var(--line); color: var(--text); background: rgba(255,255,255,.035); }
+    .section { padding: 34px 0 58px; }
+    .section-head { text-align: center; margin-bottom: 25px; }
+    .section-head h2 { margin: 0; font-size: clamp(1.5rem, 4vw, 2rem); }
+    .section-head p { color: var(--muted); margin: 5px 0 0; font-size: .95rem; }
+    .details {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px;
+    }
+    .detail {
+      padding: 22px 20px; border: 1px solid var(--line); border-radius: 18px;
+      background: linear-gradient(145deg, rgba(255,255,255,.045), rgba(255,255,255,.015));
+      text-align: center;
+    }
+    .detail .icon { font-size: 1.6rem; display: block; margin-bottom: 5px; }
+    .detail h3 { margin: 0; font-size: 1rem; color: var(--gold); }
+    .detail p { margin: 5px 0 0; color: var(--muted); font-size: .92rem; }
+    .map-card {
+      overflow: hidden; border: 1px solid var(--line); border-radius: 20px;
+      background: var(--panel);
+    }
+    .map-note {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 16px; padding: 18px 20px;
+    }
+    .map-note strong { display: block; }
+    .map-note small { color: var(--muted); }
+    .map-frame { display: block; width: 100%; height: 330px; border: 0; filter: saturate(.78) contrast(1.03); }
+    .notice {
+      margin-top: 18px; padding: 12px 16px; border-radius: 12px;
+      border: 1px dashed rgba(255,193,107,.32); color: #e8c5a9;
+      background: rgba(255,122,54,.055); font-size: .85rem;
+    }
+    footer { border-top: 1px solid var(--line); padding: 25px 0 35px; text-align: center; color: var(--muted); font-size: .85rem; }
+    footer b { color: var(--gold); }
+    @media (max-width: 680px) {
+      .wrap { width: min(100% - 28px, 540px); }
+      .topbar { padding: 16px 0; }
+      .hero { min-height: 510px; padding: 55px 0 70px; }
+      .details { grid-template-columns: 1fr; }
+      .detail { display: flex; align-items: center; text-align: right; gap: 14px; padding: 15px 17px; }
+      .detail .icon { margin: 0; width: 36px; }
+      .map-note { align-items: flex-start; flex-direction: column; }
+      .map-frame { height: 270px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="wrap topbar">
+    <a class="brand" href="#" aria-label="رامند">
+      <img src="logo.svg" alt="لوگوی رامند">
+      <span>رامند</span>
+    </a>
+    <span class="top-tag">دعوت‌نامه چهارشنبه‌سوری</span>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <div>
+        <div class="eyebrow">به گرمای آتش، به روشنیِ کنار هم بودن</div>
+        <h1>چهارشنبه‌سوری<br>با رامند</h1>
+        <p>بیایید آخرین سه‌شنبه‌ی سال را کنار هم، با لبخند و خاطره‌های تازه جشن بگیریم. حضورتان، گرمای این شب را بیشتر می‌کند.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#details">اطلاعات برنامه <span aria-hidden="true">←</span></a>
+          <a class="btn btn-quiet" href="#location">مشاهده موقعیت</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="details">
+      <div class="section-head">
+        <h2>قرار ما</h2>
+        <p>جزئیات برنامه به‌زودی اعلام می‌شود.</p>
+      </div>
+      <div class="details">
+        <article class="detail">
+          <span class="icon" aria-hidden="true">📅</span>
+          <div><h3>تاریخ</h3><p>به‌زودی اعلام می‌شود</p></div>
+        </article>
+        <article class="detail">
+          <span class="icon" aria-hidden="true">🕰️</span>
+          <div><h3>ساعت</h3><p>به‌زودی اعلام می‌شود</p></div>
+        </article>
+        <article class="detail">
+          <span class="icon" aria-hidden="true">📍</span>
+          <div><h3>مکان</h3><p>منتظر اعلام محل برگزاری باشید</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section wrap" id="location">
+      <div class="section-head">
+        <h2>محل برگزاری</h2>
+        <p>موقعیت نهایی پس از مشخص‌شدن، همین‌جا قرار می‌گیرد.</p>
+      </div>
+      <div class="map-card">
+        <div class="map-note">
+          <div>
+            <strong>نقشه‌ی نمونه</strong>
+            <small>این نقشه صرفاً برای نمایش ظاهر بخش مکان است و محل رویداد نیست.</small>
+          </div>
+          <a class="btn btn-quiet" href="https://www.google.com/maps/search/?api=1&query=Tehran" target="_blank" rel="noopener noreferrer">باز کردن نقشه نمونه ↗</a>
+        </div>
+        <iframe class="map-frame" title="نقشه نمونه تهران" loading="lazy"
+          src="https://www.google.com/maps?q=Tehran&output=embed"
+          referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      </div>
+      <div class="notice">توجه: تاریخ، ساعت و نشانی این صفحه فعلاً آزمایشی/اعلام‌نشده هستند. پیش از انتشار QR code، اطلاعات نهایی را جایگزین کنید.</div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">با مهر، <b>گروه رامند</b> · به امید دیدار در شبی پر از شادی و روشنایی</div>
+  </footer>
+</body>
+</html>
