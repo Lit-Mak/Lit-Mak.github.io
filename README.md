@@ -1,2 +1,2 @@
-# litmak.github.io
+# lit-mak.github.io
 Event
